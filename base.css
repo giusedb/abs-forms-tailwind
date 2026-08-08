@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer components {
+  .abs-label {
+    @apply block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1;
+  }
+
+  .abs-help {
+    @apply mt-1 text-sm text-gray-500 dark:text-gray-400;
+  }
+
+  .abs-error {
+    @apply mt-1 text-sm text-red-600 dark:text-red-400;
+  }
+
+  .abs-input {
+    @apply mt-1 text-sm text-gray-500 dark:text-gray-400;
+  }
+}
