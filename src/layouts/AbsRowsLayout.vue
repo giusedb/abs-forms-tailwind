@@ -37,7 +37,7 @@ const visibleFields = computed(() => {
 const {buttonGroups, hasButtons} = useFormButtons(props.form);
 
 function getErrors(field: FormFieldSchema): string[] {
-  return props.form?.state?.errors[field.name] ?? [];
+  return fields.value.get(field.name)?.state?.errors ?? [];
 }
 
 function onButtonSignal(signal: string): void {
