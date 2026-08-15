@@ -22,8 +22,8 @@
     "dev": "vite build --watch"
   },
   "dependencies": {
-    "@abs-forms/core": "*",
-    "@abs-forms/vue": "*"
+    "@abs-forms/core": "^0.1.0",
+    "@abs-forms/vue": "^0.1.0"
   },
   "peerDependencies": {
     "vue": "^3.4.0"

@@ -1,7 +1,6 @@
 import type {App} from 'vue';
 import {registry} from '@abs-forms/core';
-import AbsForm from '@abs-forms/vue/src/components/AbsForm.vue';
-import AbsField from '@abs-forms/vue/src/components/AbsField.vue';
+import {AbsForm, AbsField, AbsButton} from '@abs-forms/vue';
 import AbsInput from './components/AbsInput.vue';
 import AbsSelect from './components/AbsSelect.vue';
 import AbsTextarea from './components/AbsTextarea.vue';
@@ -9,7 +8,6 @@ import AbsCheckbox from './components/AbsCheckbox.vue';
 import AbsRadio from './components/AbsRadio.vue';
 import AbsDate from './components/AbsDate.vue';
 import AbsDateTime from './components/AbsDateTime.vue';
-import AbsButton from './components/AbsButton.vue';
 import AbsRowsLayout from './layouts/AbsRowsLayout.vue';
 
 export function AbsTailwindPlugin(app: App): void {
