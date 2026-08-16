@@ -14,11 +14,7 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "resolveJsonModule": true,
-    "isolatedModules": true,
-    "paths": {
-      "@abs-forms/core": ["../core"],
-      "@abs-forms/vue": ["../vue"]
-    }
+    "isolatedModules": true
   },
   "include": ["index.ts", "theme.ts", "widgets.ts", "src/**/*.ts", "src/**/*.vue"],
   "exclude": ["node_modules", "dist"]

@@ -23,9 +23,6 @@ export default defineConfig({
     },
   },
   resolve: {
-    alias: {
-      '@abs-forms/core': resolve(__dirname, '../core'),
-      '@abs-forms/vue': resolve(__dirname, '../vue'),
-    },
+    alias: {},
   },
 });

@@ -1,6 +1,6 @@
 <script setup lang="ts" >
 import type {FormButton} from '@abs-forms/core';
-import {getButtonClasses} from '../theme';
+import {getButtonClasses} from '../../theme';
 
 const props = defineProps<{
   button: FormButton;
